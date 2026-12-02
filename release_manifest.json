@@ -1,0 +1,485 @@
+{
+  "created_at_utc": "2026-11-28T14:46:57.428573+00:00",
+  "files": [
+    {
+      "path": "README_VI.txt",
+      "size_bytes": 3267,
+      "sha256": "343a380a2af8f4b957ce0af870b777aae5e4dfb1338257a71ac9e7031d22b61f"
+    },
+    {
+      "path": "code/collect_sources.py",
+      "size_bytes": 2890,
+      "sha256": "fa7e6dc0557e6c3ab75793f8ed9157d40caf0d82f289ef31bf83c1677141fdd6"
+    },
+    {
+      "path": "code/part_a.py",
+      "size_bytes": 21629,
+      "sha256": "d96d7293b2874cd2c22dd1f80bbc45c58b72881b242ca0885f7bbade3ecc7b08"
+    },
+    {
+      "path": "code/part_d.py",
+      "size_bytes": 22068,
+      "sha256": "0da70eaf79cee808ee5e356f56086f13d1f6d97f7c492d0699c2c51c8bc30f1f"
+    },
+    {
+      "path": "code/preprocess.py",
+      "size_bytes": 14249,
+      "sha256": "d12efec1ac951878a840b6c8cd1a7e5293054359d5233c2da2eeeb4543c8b793"
+    },
+    {
+      "path": "code/verify_release.py",
+      "size_bytes": 1792,
+      "sha256": "1c141c57d095ee121122583f377d255a6d65c1e010788b3a0a580a5c58616174"
+    },
+    {
+      "path": "data/DATASHEET.json",
+      "size_bytes": 1842,
+      "sha256": "c72bd7d6034ac7829b697786f91c25ebeed3fb6052de799890a2f193ba2d3df6"
+    },
+    {
+      "path": "data/D_all_calendar_rows.csv",
+      "size_bytes": 507415,
+      "sha256": "361f4fb9d0aecfbd1224451a8ca5142a46ffe9a32d5bcc8dfda102a8aad69b8e"
+    },
+    {
+      "path": "data/D_feature_columns.json",
+      "size_bytes": 494,
+      "sha256": "ad0ba82c9a790e2e82798b5345e77fbae77de44c2e028df4727c42e0c0dd79e6"
+    },
+    {
+      "path": "data/D_model_ready.csv",
+      "size_bytes": 304912,
+      "sha256": "6f0ce5f044dcedf62eca1259a3410e06309892a6b4361c5751f7f387398a8f86"
+    },
+    {
+      "path": "data/daily_full_calendar.csv",
+      "size_bytes": 259372,
+      "sha256": "98fee9e2cd7e0cc3dd66dee2ee7d1c046cb0d4ad7ad95b89a539a11debd0d2b3"
+    },
+    {
+      "path": "data/feature_columns.json",
+      "size_bytes": 439,
+      "sha256": "017a8c60190db901e186241b5a54c706d70e80f1e3ccb0ba8d73b4445170895f"
+    },
+    {
+      "path": "data/feature_dictionary.csv",
+      "size_bytes": 1310,
+      "sha256": "1774444baeda1659d35f3c91cc43c6c3ab949ba5f69844cab3152b616f698bf3"
+    },
+    {
+      "path": "data/missing_hour_runs.csv",
+      "size_bytes": 53073,
+      "sha256": "095cf1caa541e38246d6449c46daf3e489d4396f32d80c1c17dc017d34ccf585"
+    },
+    {
+      "path": "data/model_ready_unscaled.csv",
+      "size_bytes": 301876,
+      "sha256": "87b5f8e87d22337212f493f4190a5e9d59f0ee2337d63136ce7579f29cdbe5a7"
+    },
+    {
+      "path": "data/model_rows_all.csv",
+      "size_bytes": 501684,
+      "sha256": "e170387067fa60774552aad9672820e052fd93efc0816bf720e8ac66b92ef25d"
+    },
+    {
+      "path": "data/pm25_hourly_audit.csv",
+      "size_bytes": 6636288,
+      "sha256": "d1a7f76fa8974019eda1e5c93001028b5db70c71f94d69a7e702e5d3abd861d1"
+    },
+    {
+      "path": "data/quarantined_rows.csv",
+      "size_bytes": 1157945,
+      "sha256": "22a1cb32fed3f3638a0d7bbbbeb693479c3ac09df69e3963135ac031912c4b63"
+    },
+    {
+      "path": "data/weather_hourly.csv",
+      "size_bytes": 2416992,
+      "sha256": "f14ec4c162bc969e54b5736ccddf6c6a0f360d331bd67d77524cde1baee419c2"
+    },
+    {
+      "path": "figures/D_AQI_confusion.png",
+      "size_bytes": 67906,
+      "sha256": "8054aaac2f6a37049b2b20d757de62e925e8f28b6c911ac1bf866cb424273c4c"
+    },
+    {
+      "path": "figures/D_coverage.png",
+      "size_bytes": 138469,
+      "sha256": "a904d075df02564d2ce4037958c5cf7b57e2d3ccbf32257a01de8002a6cd2c40"
+    },
+    {
+      "path": "figures/D_errors.png",
+      "size_bytes": 109813,
+      "sha256": "fa51fbc26bb9988df0ddab6d55de813c04699715b8c9893659a84ad2dc5ee3f4"
+    },
+    {
+      "path": "figures/D_model_comparison.png",
+      "size_bytes": 52868,
+      "sha256": "ab2484292a5bd292112cac3d7c2f29197e03367473ad5ed84264305b5f05a598"
+    },
+    {
+      "path": "figures/D_seasonal.png",
+      "size_bytes": 49020,
+      "sha256": "d04c0303348c79b07a2d47d095196e67768d1d99d745d1902268261870a90fff"
+    },
+    {
+      "path": "figures/D_test_predictions.png",
+      "size_bytes": 175762,
+      "sha256": "064fec0547d218d52f396dbaf45606cc0ef011fb2a1a6bdc64c0b1a7a31722d1"
+    },
+    {
+      "path": "figures/preprocessing_coverage.png",
+      "size_bytes": 140428,
+      "sha256": "f12bdd26f7add1fc3674fb15d4f8ad760a0974758290dfa10733a485f7393fc9"
+    },
+    {
+      "path": "inputs/Hanoi_AirNow_PM25_3years_checked.zip",
+      "size_bytes": 658726,
+      "sha256": "d5428d0a666d74d37fef72419e7ed7208f7c2ce3c6bdfd306991441e20e646fb"
+    },
+    {
+      "path": "inputs/weather_era5_raw.json",
+      "size_bytes": 1252144,
+      "sha256": "2db960601589e5170b078f4bfaa3401af842bd9176ac0e588dab74bcbd726054"
+    },
+    {
+      "path": "inputs/weather_request.json",
+      "size_bytes": 718,
+      "sha256": "f65057a1faf0d7a3da66b92d7af3a61c5e20c7df48d1b7b46a47c0329654aaf2"
+    },
+    {
+      "path": "logs/notebook_execution.log",
+      "size_bytes": 240,
+      "sha256": "ced4c4a0cec40970719342ac654001990659b3e70daa66b2a7672ec60e0e2747"
+    },
+    {
+      "path": "models/MODEL_CARD.json",
+      "size_bytes": 5193,
+      "sha256": "1f4dca5c87862ed9794783be069d945a8baf6d4a575aa832b824e6d6e09ea5e0"
+    },
+    {
+      "path": "models/full_Climatology.json",
+      "size_bytes": 2729,
+      "sha256": "0be714eb3fc23101ed393edfe1ea6802f6522ffda10389c47dd1c8e7ef635758"
+    },
+    {
+      "path": "models/full_ElasticNet.json",
+      "size_bytes": 3505,
+      "sha256": "957d80fe435ff4a873226c6557763106b5b1a08fe9068efe480d197b2714456a"
+    },
+    {
+      "path": "models/full_Lasso.json",
+      "size_bytes": 3191,
+      "sha256": "1134f4b4dd71dd8397df901ef7f3171470206fc025605c81a982146acf0348b9"
+    },
+    {
+      "path": "models/full_OLS.json",
+      "size_bytes": 3726,
+      "sha256": "a92f7b959309bc1305e8493f25445bdaec402c5428be2a2a86445e53f2f04199"
+    },
+    {
+      "path": "models/full_Persistence.json",
+      "size_bytes": 2386,
+      "sha256": "e29ba82adaea3b79bc8c7b79182aa016eefa0a39b282d990bac8fceae5b32b9c"
+    },
+    {
+      "path": "models/full_Ridge.json",
+      "size_bytes": 3737,
+      "sha256": "b6f2c2cbb47095ec962b96035c33c6d3d97f4fe2b192abdf42574e64f0576f2a"
+    },
+    {
+      "path": "models/no_weather_Climatology.json",
+      "size_bytes": 2204,
+      "sha256": "f442741a85f68c1c5da892792f0979e0d460c32d37ac3f77164d1a05dde71b94"
+    },
+    {
+      "path": "models/no_weather_ElasticNet.json",
+      "size_bytes": 2728,
+      "sha256": "f4ab45339bd63c3bc7c1e14ca45d5bdbb02a8268c6ac01d0eee17ce604e96bbc"
+    },
+    {
+      "path": "models/no_weather_Lasso.json",
+      "size_bytes": 2443,
+      "sha256": "3eca58236e5801eac5abd6eac4dd11bf4d8494ecc46408a53fe0c516fac76dd7"
+    },
+    {
+      "path": "models/no_weather_OLS.json",
+      "size_bytes": 2868,
+      "sha256": "d4f8a59540cb9393aaf8fe3c5ad8e2f7334596d4da6deb0ad8f72af186bb8893"
+    },
+    {
+      "path": "models/no_weather_Persistence.json",
+      "size_bytes": 1861,
+      "sha256": "24558ae4494e9aaca2caf6d7c460d32abef3462301f42331f33c4acc9265a7ce"
+    },
+    {
+      "path": "models/no_weather_Ridge.json",
+      "size_bytes": 2890,
+      "sha256": "d3ed96d20fcad187eabb8b93279d1b2d9f71f67b04fa1e7dfee1198f241a247a"
+    },
+    {
+      "path": "notebooks/05_Phan_D_Du_bao_PM25_Colab.ipynb",
+      "size_bytes": 906573,
+      "sha256": "ab9c7884edf58aab73e9eee728938c6a1848110afdc43efab6a026166663f7a4"
+    },
+    {
+      "path": "reports/05_Bao_cao_Phan_D_Du_bao_PM25.docx",
+      "size_bytes": 606005,
+      "sha256": "2c52d189a559245f5659ba0a82933fae5821e2be195c33f1cd4db2ca9350942c"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 117,
+      "sha256": "b1ff0b7bc4ddaa26a362168af9860c8a1698b95d3e9eb5bfe641b3028d49afcc"
+    },
+    {
+      "path": "results/D_AQI_confusion.csv",
+      "size_bytes": 103,
+      "sha256": "ac0ab0f98c767736df459df76a2b054c86b09576f87b350511c7bcd849773541"
+    },
+    {
+      "path": "results/D_full_and_no_weather_test.csv",
+      "size_bytes": 1899,
+      "sha256": "866cf0b65bd5f1976ac2552584fa9506fba24d20bba5225c9ed6ff6b58ee78ff"
+    },
+    {
+      "path": "results/D_largest_errors.csv",
+      "size_bytes": 2736,
+      "sha256": "484e5477756e6aa54165410c132468596d9c314d540d8e230c979a2b31e44af9"
+    },
+    {
+      "path": "results/D_one_prediction_example.json",
+      "size_bytes": 419,
+      "sha256": "dfb55d2500d59679a543919208a8363d5c42408ac3942fb5afb4598bbd3c2fc6"
+    },
+    {
+      "path": "results/D_summary.json",
+      "size_bytes": 5720,
+      "sha256": "dfc4f8ac7745a9223747b20ed4d55dab498275190ac60d718dbf4a08bf8a06c8"
+    },
+    {
+      "path": "results/config_before_fit.json",
+      "size_bytes": 1713,
+      "sha256": "6e4c683168cec903e6a5fa0c162e311fa8b9d652faad5245bd0f10ff3e3cc3fe"
+    },
+    {
+      "path": "results/coverage_sensitivity.csv",
+      "size_bytes": 88,
+      "sha256": "df127144464653d7a372228f48993d1cd2e753126817d4562570cc24301f87f2"
+    },
+    {
+      "path": "results/environment.json",
+      "size_bytes": 225,
+      "sha256": "0ac4d799f17fc80c4d554097a93f44d830019696f9cd6d4d3f30760c1be923ce"
+    },
+    {
+      "path": "results/full_CV_all_scores.csv",
+      "size_bytes": 80245,
+      "sha256": "362d09f3718c2b32df694269ce09755ec3f71caa4256fa5c958af808a7a200d2"
+    },
+    {
+      "path": "results/full_CV_candidates_summary.csv",
+      "size_bytes": 12558,
+      "sha256": "42bd359eaa8ab55a39f31869012889e5135151c301bbaf98d171c5b6707e217a"
+    },
+    {
+      "path": "results/full_CV_folds.csv",
+      "size_bytes": 701,
+      "sha256": "1050199ad5bca26ca62e3c4ee8004a9a7010fd86cdf7a724bb726d9c3ae34473"
+    },
+    {
+      "path": "results/full_CV_scalers.json",
+      "size_bytes": 10425,
+      "sha256": "78a5147f8110486192c3d8b34451cc0b98e5ab6ec055591703b04ccee7d5e3a1"
+    },
+    {
+      "path": "results/full_CV_selected.csv",
+      "size_bytes": 898,
+      "sha256": "44658fe3daff21fc243fd738bf363d1a36f14d9d70f0f653fe9e7b77af91ec74"
+    },
+    {
+      "path": "results/full_CV_selected_predictions.csv",
+      "size_bytes": 157071,
+      "sha256": "fec03ca635ae512ed64e81331cee546dd314efc4db8f2de7212c357e0f43dd6f"
+    },
+    {
+      "path": "results/full_coefficients.csv",
+      "size_bytes": 5163,
+      "sha256": "41f5ef0dd3528a1120527121887f9fd61a54f4bb1ff1cac9289ba646eec0d9b4"
+    },
+    {
+      "path": "results/full_coverage_sensitivity_scores.csv",
+      "size_bytes": 2548,
+      "sha256": "84f0836a204801d2f228fa1221e61a522a835b67dccb45d0815c96a0e868b071"
+    },
+    {
+      "path": "results/full_reference_checks.csv",
+      "size_bytes": 315,
+      "sha256": "996301c2d5a4d5f6b43653091a7ea9b1f6c6fd924eb817db097f6e87e0a9b061"
+    },
+    {
+      "path": "results/full_seasonal_scores.csv",
+      "size_bytes": 2555,
+      "sha256": "e5688f179215325fa9e57548ae8514e605bb315391b12ae48151602bf97372b6"
+    },
+    {
+      "path": "results/full_test_block_summary.csv",
+      "size_bytes": 537,
+      "sha256": "cf009ec87206b286e48b7a53e988d7540488c1bf84f90a8afd933649dfbfa407"
+    },
+    {
+      "path": "results/full_test_calendar_blocks.csv",
+      "size_bytes": 3865,
+      "sha256": "87b77ab81a99ecf2818e4cbeac0caab5a55b12fdb55c8629a8d81098d98fa408"
+    },
+    {
+      "path": "results/full_test_predictions.csv",
+      "size_bytes": 152850,
+      "sha256": "fe39ed02225dff0660a5b70b738f61cd5abf7b53fa2cba556ba4e826a5dc9b58"
+    },
+    {
+      "path": "results/full_test_scores.csv",
+      "size_bytes": 970,
+      "sha256": "1ad3a3c13976ce369377bec5790c97590349844ecfda37ceb014304ac6b53841"
+    },
+    {
+      "path": "results/independent_release_checks.csv",
+      "size_bytes": 714,
+      "sha256": "ef4ed547e4c938914b255494bb2236b991602802c61e8c8d112f16e78fbd948a"
+    },
+    {
+      "path": "results/leakage_checks.csv",
+      "size_bytes": 1397,
+      "sha256": "8236d2f3d2b5778e229f18895812aed03f0d873d08dd5f15c378526afc1575f3"
+    },
+    {
+      "path": "results/no_weather_CV_all_scores.csv",
+      "size_bytes": 82931,
+      "sha256": "863e2507daed1b959ad6db5f5e62db04469e927f241a41d5c50c06e46ac40d52"
+    },
+    {
+      "path": "results/no_weather_CV_candidates_summary.csv",
+      "size_bytes": 12539,
+      "sha256": "2d041dec8edae48fa07d7a049b9bdb2d3ea58a47d63a9bfea28771461fcc61da"
+    },
+    {
+      "path": "results/no_weather_CV_folds.csv",
+      "size_bytes": 731,
+      "sha256": "630fa6c250d78a4de9fcaaf34b69585e8db4cf6117936a04db7326a6990a0ce3"
+    },
+    {
+      "path": "results/no_weather_CV_scalers.json",
+      "size_bytes": 7751,
+      "sha256": "cb70252a57e57c58c388822109979428015bd7f642f6c835f4f70a3eba2764ac"
+    },
+    {
+      "path": "results/no_weather_CV_selected.csv",
+      "size_bytes": 925,
+      "sha256": "77e394ea5f3a931b8ddae2a448787a11320145008e0ba84d3e5b7ed3da080bb0"
+    },
+    {
+      "path": "results/no_weather_CV_selected_predictions.csv",
+      "size_bytes": 167725,
+      "sha256": "ab27cc638f72949a608250c126fee139f5dfb32fa274ffcfdb5e5825c1384a27"
+    },
+    {
+      "path": "results/no_weather_coefficients.csv",
+      "size_bytes": 3657,
+      "sha256": "48d7a366827855bd04970aeced43dec29d053dba46f35e31c2d141bab5d2a0d7"
+    },
+    {
+      "path": "results/no_weather_coverage_sensitivity_scores.csv",
+      "size_bytes": 2705,
+      "sha256": "78071c24b684182a7fd0377051adbcfcde33c8eae52d5e128e62836328292656"
+    },
+    {
+      "path": "results/no_weather_reference_checks.csv",
+      "size_bytes": 337,
+      "sha256": "1f246606244c74f089528bbf6faf14f4bfe9224fd9fdb7aaff46a7cfb8596e47"
+    },
+    {
+      "path": "results/no_weather_seasonal_scores.csv",
+      "size_bytes": 2726,
+      "sha256": "26419e53373655b462601079e07dc207eff5e8c7ede9d57c57f3b0fe2fddf3c7"
+    },
+    {
+      "path": "results/no_weather_test_block_summary.csv",
+      "size_bytes": 533,
+      "sha256": "f0897eeaf3f2310acc0e7f1b9eb860592529389f2ca66cc436490971f4f3feb1"
+    },
+    {
+      "path": "results/no_weather_test_calendar_blocks.csv",
+      "size_bytes": 4086,
+      "sha256": "59fa4ff7dfa28f778577d76cf7b152b9e9a74102a6daa83b54281a9b06d897ff"
+    },
+    {
+      "path": "results/no_weather_test_predictions.csv",
+      "size_bytes": 158783,
+      "sha256": "1e234611cef2c078126f8dfc41c52ae52be0cd450fabda8e280a22ba7b9a53c5"
+    },
+    {
+      "path": "results/no_weather_test_scores.csv",
+      "size_bytes": 1045,
+      "sha256": "0bfe563fcf2bf9436d8e9183ed7d119447cd2a76ef7c8e6506114b489cd0d935"
+    },
+    {
+      "path": "results/notebook_execution_validation.json",
+      "size_bytes": 241,
+      "sha256": "fe3ce65356aa40eece921690a8608f87490cba7f325b410bab08531cbd1fb04d"
+    },
+    {
+      "path": "results/preprocessing_summary.json",
+      "size_bytes": 2331,
+      "sha256": "45b1d67ede7538652242e0beae75256b6e8999795ca6d9efc375809500631c57"
+    },
+    {
+      "path": "results/selection_frozen_before_test.json",
+      "size_bytes": 1687,
+      "sha256": "593a8d91976ac30cee1ef6b0e9382ae5a97b1444f4f381c0f9dfa1c313bf4959"
+    },
+    {
+      "path": "run_log.txt",
+      "size_bytes": 8605,
+      "sha256": "833730cf98afae6c9653a050cbfcad610a8922b1113af389516bfaa76134ccf6"
+    },
+    {
+      "path": "sources/README_VI.txt",
+      "size_bytes": 2166,
+      "sha256": "a32450ba66bbc34d2bd36a5e16da0fe05b3ba18bce88e73aa23af3a4c893b7c3"
+    },
+    {
+      "path": "sources/best_window_quality.json",
+      "size_bytes": 4489,
+      "sha256": "0601253fc14c8f42a277dcbd77f177dfc0737de3f972dadf0d99bdf550184339"
+    },
+    {
+      "path": "sources/location-7441-20180120.csv.gz",
+      "size_bytes": 245,
+      "sha256": "f8d01f9450f052bd2c5335b86f0e17ff272810419d5c54581f8c3f9282a703ac"
+    },
+    {
+      "path": "sources/location-7441-20190120.csv.gz",
+      "size_bytes": 287,
+      "sha256": "7056e5c785e61ea61ff2861785ec06f596a21cfb3c7855e009b0dfd6df31a197"
+    },
+    {
+      "path": "sources/location-7441-20200702.csv.gz",
+      "size_bytes": 276,
+      "sha256": "3845f3f1b5db8e16106838db81a6c3302cd0ed32563c7183004f4f16cad1c86d"
+    },
+    {
+      "path": "sources/references.csv",
+      "size_bytes": 1123,
+      "sha256": "5a4dc1ef87b98bbc9de3a1286b40b689cccc70e6517a2d4c6ccd5102e5e99d52"
+    },
+    {
+      "path": "sources/source_verification.json",
+      "size_bytes": 3632,
+      "sha256": "3b0ebeb70745b2dc2e1543c5d6cb9394103c6fdd29d6aff00a2dadd3a0f0183b"
+    },
+    {
+      "path": "sources/weather_live_response.json",
+      "size_bytes": 1252143,
+      "sha256": "e3169d4cf900c17bcd85f2f587bc576cd4a424cac56d9014b1f6f5f1584d08eb"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "raw_rows": 24386,
+  "negative_rows": 4530,
+  "nonfinite_rows": 0,
+  "duplicate_rows": 0,
+  "valid_hours": 19856,
+  "expected_hours": 26304,
+  "coverage_pct": 75.48661800486617,
+  "absent_source_hours": 1918,
+  "missing_valid_hours": 6448,
+  "largest_missing_hours": 2880,
+  "calendar_days": 1096,
+  "accepted_days_18h": 786,
+  "complete_24h_days": 472,
+  "days_without_any_valid_hour": 159,
+  "feature_days_forward_filled": 125,
+  "high_value_flags_retained": 261,
+  "max_hourly_pm25": 555.0,
+  "model_ready_rows": 643,
+  "feature_count": 24,
+  "split_counts": {
+    "train": 308,
+    "validation": 169,
+    "test": 166
+  },
+  "split_ranges": {
+    "test": {
+      "feature_start": "2020-06-30 00:00:00+07:00",
+      "feature_end": "2021-01-17 00:00:00+07:00",
+      "target_start": "2020-07-01 00:00:00+07:00",
+      "target_end": "2021-01-18 00:00:00+07:00"
+    },
+    "train": {
+      "feature_start": "2018-02-06 00:00:00+07:00",
+      "feature_end": "2019-12-30 00:00:00+07:00",
+      "target_start": "2018-02-07 00:00:00+07:00",
+      "target_end": "2019-12-31 00:00:00+07:00"
+    },
+    "validation": {
+      "feature_start": "2019-12-31 00:00:00+07:00",
+      "feature_end": "2020-06-29 00:00:00+07:00",
+      "target_start": "2020-01-01 00:00:00+07:00",
+      "target_end": "2020-06-30 00:00:00+07:00"
+    }
+  },
+  "minimum_hours_per_label": 18,
+  "maximum_feature_forward_fill_days": 2,
+  "weather_grid_latitude": 21.0,
+  "weather_grid_longitude": 105.75,
+  "weather_source": "Open-Meteo ERA5 historical reanalysis; retrospective evaluation only",
+  "source_sha256": "d5428d0a666d74d37fef72419e7ed7208f7c2ce3c6bdfd306991441e20e646fb",
+  "weather_sha256": "2db960601589e5170b078f4bfaa3401af842bd9176ac0e588dab74bcbd726054",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "checks": {
+    "old_nonnegative_reproduced_exactly": true,
+    "no_duplicate_sensor_timestamp": true,
+    "hourly_grid_is_complete": true,
+    "daily_calendar_is_complete": true,
+    "every_target_is_next_calendar_day": true,
+    "no_filled_target": true,
+    "no_numeric_missing_in_model_ready": true,
+    "forward_fill_age_at_most_two": true,
+    "weather_hourly_complete": true,
+    "aqi_breakpoints_verified": true,
+    "aqi_reference_55_7_equals_110": true,
+    "future_perturbation_does_not_change_past_fill": true
+  }
+}
+full completed CV fold 1: 251 train / 17 validation
+full completed CV fold 2: 268 train / 40 validation
+full completed CV fold 3: 308 train / 58 validation
+full completed CV fold 4: 366 train / 57 validation
+full completed CV fold 5: 423 train / 54 validation
+no_weather completed CV fold 1: 251 train / 17 validation
+no_weather completed CV fold 2: 268 train / 40 validation
+no_weather completed CV fold 3: 308 train / 58 validation
+no_weather completed CV fold 4: 366 train / 57 validation
+no_weather completed CV fold 5: 423 train / 54 validation
+{
+  "rows": 643,
+  "features": 26,
+  "no_weather_features": 19,
+  "development_rows": 477,
+  "test_rows": 166,
+  "selected_ML_by_CV": "Lasso",
+  "selected_overall_by_CV": "Lasso",
+  "chosen_test_score": {
+    "mode": "full",
+    "model": "Lasso",
+    "lambda_A": 1.2559432157547896,
+    "l1_ratio": 1.0,
+    "negative_raw_predictions": 0,
+    "n": 166,
+    "MAE": 11.86170386872079,
+    "RMSE": 16.479001917299833,
+    "mean_error": 2.984743550561453,
+    "skill_MAE": 0.0860935090920043,
+    "skill_RMSE": 0.13304207117512723,
+    "AQI_level_accuracy": 0.5481927710843374
+  },
+  "CV_best_per_family": [
+    {
+      "candidate": "Lasso|1.25594321575|1",
+      "model": "Lasso",
+      "lambda_A": 1.2559432157547896,
+      "l1_ratio": 1.0,
+      "folds": 5,
+      "RMSE_mean": 20.1895306549551,
+      "RMSE_SD": 9.839301398426706,
+      "MAE_mean": 15.315282725855273,
+      "MAE_SD": 7.3063125686393295,
+      "AQI_accuracy_mean": 0.5894501381919979
+    },
+    {
+      "candidate": "ElasticNet|0.679678195439|0.75",
+      "model": "ElasticNet",
+      "lambda_A": 0.6796781954392627,
+      "l1_ratio": 0.75,
+      "folds": 5,
+      "RMSE_mean": 20.507613934328504,
+      "RMSE_SD": 10.254686286739195,
+      "MAE_mean": 15.482045156483451,
+      "MAE_SD": 7.305135596764821,
+      "AQI_accuracy_mean": 0.6110984583387701
+    },
+    {
+      "candidate": "Ridge|0.1|1",
+      "model": "Ridge",
+      "lambda_A": 0.1,
+      "l1_ratio": 1.0,
+      "folds": 5,
+      "RMSE_mean": 20.753044045626062,
+      "RMSE_SD": 10.142049323365796,
+      "MAE_mean": 15.909328261085244,
+      "MAE_SD": 7.090370252948094,
+      "AQI_accuracy_mean": 0.6161723979771381
+    },
+    {
+      "candidate": "OLS|0|1",
+      "model": "OLS",
+      "lambda_A": 0.0,
+      "l1_ratio": 1.0,
+      "folds": 5,
+      "RMSE_mean": 20.96769950209431,
+      "RMSE_SD": 10.05178808246646,
+      "MAE_mean": 16.070431993114934,
+      "MAE_SD": 7.0546893301679585,
+      "AQI_accuracy_mean": 0.5925933833908639
+    },
+    {
+      "candidate": "Persistence|0|1",
+      "model": "Persistence",
+      "lambda_A": 0.0,
+      "l1_ratio": 1.0,
+      "folds": 5,
+      "RMSE_mean": 23.502924086231914,
+      "RMSE_SD": 10.362191980675284,
+      "MAE_mean": 17.246356699422275,
+      "MAE_SD": 7.091057141577643,
+      "AQI_accuracy_mean": 0.51223944185458
+    },
+    {
+      "candidate": "Climatology|0|1",
+      "model": "Climatology",
+      "lambda_A": 0.0,
+      "l1_ratio": 1.0,
+      "folds": 5,
+      "RMSE_mean": 33.98561614937248,
+      "RMSE_SD": 18.522445739648667,
+      "MAE_mean": 26.306846005898752,
+      "MAE_SD": 13.918770775816624,
+      "AQI_accuracy_mean": 0.3596013783613869
+    }
+  ],
+  "test_all_models": [
+    {
+      "mode": "full",
+      "model": "Lasso",
+      "lambda_A": 1.2559432157547896,
+      "l1_ratio": 1.0,
+      "negative_raw_predictions": 0,
+      "n": 166,
+      "MAE": 11.86170386872079,
+      "RMSE": 16.479001917299833,
+      "mean_error": 2.984743550561453,
+      "skill_MAE": 0.0860935090920043,
+      "skill_RMSE": 0.13304207117512723,
+      "AQI_level_accuracy": 0.5481927710843374
+    },
+    {
+      "mode": "full",
+      "model": "ElasticNet",
+      "lambda_A": 0.6796781954392627,
+      "l1_ratio": 0.75,
+      "negative_raw_predictions": 0,
+      "n": 166,
+      "MAE": 11.913935122259343,
+      "RMSE": 16.868321144872915,
+      "mean_error": 2.0324571860415857,
+      "skill_MAE": 0.08206925741910431,
+      "skill_RMSE": 0.11256004241620565,
+      "AQI_level_accuracy": 0.572289156626506
+    },
+    {
+      "mode": "full",
+      "model": "Ridge",
+      "lambda_A": 0.1,
+      "l1_ratio": 1.0,
+      "negative_raw_predictions": 0,
+      "n": 166,
+      "MAE": 11.545360096964734,
+      "RMSE": 16.55186946084161,
+      "mean_error": 1.4474970787141803,
+      "skill_MAE": 0.11046678881352512,
+      "skill_RMSE": 0.1292085201539811,
+      "AQI_level_accuracy": 0.5963855421686747
+    },
+    {
+      "mode": "full",
+      "model": "OLS",
+      "lambda_A": 0.0,
+      "l1_ratio": 1.0,
+      "negative_raw_predictions": 0,
+      "n": 166,
+      "MAE": 12.04528969569983,
+      "RMSE": 16.744357475215924,
+      "mean_error": 1.826994603306383,
+      "skill_MAE": 0.07194880603991649,
+      "skill_RMSE": 0.11908175330832782,
+      "AQI_level_accuracy": 0.5602409638554217
+    },
+    {
+      "mode": "full",
+      "model": "Persistence",
+      "lambda_A": 0.0,
+      "l1_ratio": 1.0,
+      "negative_raw_predictions": 0,
+      "n": 166,
+      "MAE": 12.979122029143051,
+      "RMSE": 19.007844982323963,
+      "mean_error": -0.35295472507880493,
+      "skill_MAE": 0.0,
+      "skill_RMSE": 0.0,
+      "AQI_level_accuracy": 0.4759036144578313
+    },
+    {
+      "mode": "full",
+      "model": "Climatology",
+      "lambda_A": 0.0,
+      "l1_ratio": 1.0,
+      "negative_raw_predictions": 0,
+      "n": 166,
+      "MAE": 20.520870922835247,
+      "RMSE": 28.682232478248455,
+      "mean_error": -1.269170680410306,
+      "skill_MAE": -0.5810677237457287,
+      "skill_RMSE": -0.5089681394666798,
+      "AQI_level_accuracy": 0.3253012048192771
+    }
+  ],
+  "leakage_checks_passed": 16,
+  "elapsed_seconds": 10.870584487915039,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "training_deterministic": true,
+  "test_not_used_for_selection": true,
+  "limitations": [
+    "Three-year calendar coverage is incomplete; 120-day gap remains.",
+    "OpenAQ public S3 archive rather than authenticated v3 API collection.",
+    "ERA5 has delayed retrospective availability.",
+    "PM2.5 AQI subindex only; not a certified multi-pollutant public VN_AQI.",
+    "Burning feature is month proxy, not daily fire ground truth.",
+    "Test period has no MAM season.",
+    "One station does not represent all Hanoi."
+  ]
+}

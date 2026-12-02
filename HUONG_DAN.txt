@@ -1,0 +1,3 @@
+Kết quả đã chạy phần C. Mở notebook cùng tên phần C bằng Colab và chọn Run all để tái tạo.
+C2: 500 lần mỗi bậc; C3: 2000 lần mỗi rho; C4 C5: 5 seed.
+CSV trong results, 7 hình trong figures, thiết lập và phiên bản ở summary.json.
